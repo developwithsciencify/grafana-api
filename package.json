@@ -1,0 +1,26 @@
+{
+  "name": "grafana-api",
+  "version": "1.1.0",
+  "description": "Developer-friendly Grafana HTTP API SDK for dashboards, datasources, folders, alerts, and annotations.",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "src"
+  ],
+  "scripts": {
+    "test": "node test.js"
+  },
+  "repository": "developwithsciencify/grafana-api",
+  "dependencies": {
+    "axios": "^1.9.0",
+    "zod": "^3.23.8"
+  },
+  "keywords": [
+    "grafana",
+    "monitoring",
+    "dashboards",
+    "observability",
+    "api"
+  ],
+  "license": "MIT"
+}
